@@ -1,0 +1,121 @@
+derivacion_id,edad_rango,especialidad,urgencia,confianza,metodo,alarmas,motivos_revision,intervenciones_guardrails,datos_ocultados
+DER-001,65+,Cardiología,Regular,0.89,Híbrido,,,,0
+DER-002,0-17,Otra,Regular,0.86,Híbrido,,,,0
+DER-003,18-39,Salud mental,Regular,0.86,Híbrido,,,,0
+DER-004,0-17,Traumatología,Regular,0.91,Híbrido,,,,0
+DER-005,40-64,Otra,Preferente,0.84,Híbrido,,,,0
+DER-006,40-64,Gastroenterología,Urgente,0.94,Híbrido,Sangrado digestivo,,,0
+DER-007,18-39,Gastroenterología,Preferente,0.84,Híbrido,,,,0
+DER-008,18-39,Cardiología,Regular,0.91,Híbrido,,,,0
+DER-009,40-64,Dermatología,Regular,0.86,Híbrido,,,,0
+DER-010,18-39,Salud mental,Urgente,0.94,Híbrido,Ideas de suicidio con plan,,,0
+DER-011,65+,Cardiología,Regular,0.89,Híbrido,,,,0
+DER-012,18-39,Salud mental,Regular,0.86,Híbrido,,,,0
+DER-013,65+,Otra,Regular,0.45,Híbrido,,Especialidad sin evidencia directa en el texto,,0
+DER-014,18-39,Dermatología,Regular,0.86,Híbrido,,,,2
+DER-015,40-64,Traumatología,Urgente,0.94,Híbrido,Fractura expuesta,,,1
+DER-016,0-17,Traumatología,Preferente,0.87,Híbrido,,,,0
+DER-017,40-64,Salud mental,Regular,0.86,Híbrido,,,,0
+DER-018,0-17,Otra,Regular,0.86,Híbrido,,,,1
+DER-019,0-17,Dermatología,Regular,0.86,Híbrido,,,,0
+DER-020,65+,Otra,Preferente,0.74,Híbrido,,,,0
+DER-021,18-39,Salud mental,Regular,0.86,Híbrido,,,,0
+DER-022,18-39,Dermatología,Regular,0.86,Híbrido,,,,0
+DER-023,40-64,Dermatología,Urgente,0.94,Híbrido,Erupción con fiebre y ampollas en mucosas,,,0
+DER-024,65+,Traumatología,Preferente,0.84,Híbrido,,,,0
+DER-025,40-64,Gastroenterología,Regular,0.86,Híbrido,,,,0
+DER-026,18-39,Cardiología,Urgente,0.94,Híbrido,Desmayo con palpitaciones,,,0
+DER-027,18-39,Gastroenterología,Urgente,0.94,Híbrido,Sangrado digestivo,,,0
+DER-028,18-39,Salud mental,Regular,0.86,Híbrido,,,,0
+DER-029,65+,Gastroenterología,Regular,0.86,Híbrido,,,,0
+DER-030,18-39,Salud mental,Preferente,0.84,Híbrido,,,,0
+DER-031,18-39,Salud mental,Preferente,0.87,Híbrido,,,,0
+DER-032,18-39,Salud mental,Regular,0.86,Híbrido,,,,0
+DER-033,40-64,Dermatología,Regular,0.86,Híbrido,,,,0
+DER-034,18-39,Gastroenterología,Urgente,0.94,Híbrido,Sangrado digestivo,,,0
+DER-035,0-17,Traumatología,Urgente,0.94,Híbrido,Fractura expuesta,,,0
+DER-036,0-17,Otra,Preferente,0.74,Híbrido,,,,1
+DER-037,40-64,Traumatología,Preferente,0.84,Híbrido,,,,0
+DER-038,65+,Otra,Preferente,0.84,Híbrido,,,,0
+DER-039,65+,Gastroenterología,Urgente,0.94,Híbrido,Sangrado digestivo,,,0
+DER-040,65+,Cardiología,Urgente,0.94,Híbrido,Dolor de pecho opresivo con síntomas,,,0
+DER-041,40-64,Traumatología,Regular,0.91,Híbrido,,,,0
+DER-042,40-64,Dermatología,Preferente,0.87,Híbrido,,,,2
+DER-043,40-64,Cardiología,Urgente,0.94,Híbrido,Desmayo con palpitaciones,,,0
+DER-044,18-39,Gastroenterología,Regular,0.89,Híbrido,,,,0
+DER-045,0-17,Otra,Regular,0.86,Híbrido,,,,0
+DER-046,18-39,Cardiología,Preferente,0.79,Híbrido,,,,0
+DER-047,0-17,Dermatología,Regular,0.86,Híbrido,,,,0
+DER-048,40-64,Cardiología,Preferente,0.84,Híbrido,,,,0
+DER-049,65+,Traumatología,Preferente,0.84,Híbrido,,,,0
+DER-050,40-64,Salud mental,Urgente,0.94,Híbrido,Ideas de suicidio con plan,,,0
+DER-051,40-64,Gastroenterología,Preferente,0.87,Híbrido,,,,0
+DER-052,65+,Otra,Regular,0.89,Híbrido,,,,0
+DER-053,40-64,Gastroenterología,Preferente,0.84,Híbrido,,,,0
+DER-054,65+,Gastroenterología,Preferente,0.87,Híbrido,,,,0
+DER-055,65+,Traumatología,Preferente,0.84,Híbrido,,,,0
+DER-056,0-17,Otra,Preferente,0.74,Híbrido,,,,0
+DER-057,40-64,Cardiología,Regular,0.89,Híbrido,,,,0
+DER-058,65+,Gastroenterología,Regular,0.86,Híbrido,,,,0
+DER-059,65+,Cardiología,Regular,0.91,Híbrido,,,,0
+DER-060,0-17,Dermatología,Urgente,0.94,Híbrido,Erupción con fiebre y ampollas en mucosas,,,0
+DER-061,40-64,Dermatología,Preferente,0.84,Híbrido,,,,0
+DER-062,0-17,Traumatología,Regular,0.86,Híbrido,,,,0
+DER-063,65+,Cardiología,Regular,0.91,Híbrido,,,,0
+DER-064,65+,Otra,Regular,0.45,Híbrido,,Especialidad sin evidencia directa en el texto,,0
+DER-065,40-64,Traumatología,Preferente,0.87,Híbrido,,,,0
+DER-066,40-64,Salud mental,Preferente,0.87,Híbrido,,,,0
+DER-067,40-64,Traumatología,Regular,0.86,Híbrido,,,,0
+DER-068,65+,Gastroenterología,Urgente,0.94,Híbrido,Sangrado digestivo,,,0
+DER-069,40-64,Traumatología,Urgente,0.94,Híbrido,Fractura expuesta,,,0
+DER-070,18-39,Cardiología,Urgente,0.94,Híbrido,Dolor de pecho opresivo con síntomas,,,0
+DER-071,0-17,Salud mental,Preferente,0.84,Híbrido,,,,0
+DER-072,0-17,Dermatología,Regular,0.86,Híbrido,,,,0
+DER-073,65+,Otra,Regular,0.86,Híbrido,,,,0
+DER-074,40-64,Traumatología,Regular,0.89,Híbrido,,,,0
+DER-075,18-39,Traumatología,Regular,0.86,Híbrido,,,,0
+DER-076,18-39,Traumatología,Preferente,0.84,Híbrido,,,,0
+DER-077,18-39,Cardiología,Urgente,0.94,Híbrido,Dolor de pecho opresivo con síntomas,,,0
+DER-078,18-39,Cardiología,Preferente,0.79,Híbrido,,,,0
+DER-079,65+,Otra,Preferente,0.84,Híbrido,,,,0
+DER-080,65+,Gastroenterología,Regular,0.89,Híbrido,,,,0
+DER-081,65+,Traumatología,Regular,0.86,Híbrido,,,,0
+DER-082,65+,Cardiología,Urgente,0.94,Híbrido,Desmayo con palpitaciones,,,0
+DER-083,0-17,Traumatología,Regular,0.91,Híbrido,,,,0
+DER-084,40-64,Traumatología,Urgente,0.94,Híbrido,Pérdida de fuerza con compromiso de esfínteres,,,0
+DER-085,0-17,Salud mental,Preferente,0.87,Híbrido,,,,0
+DER-086,65+,Gastroenterología,Urgente,0.94,Híbrido,Sangrado digestivo,,,0
+DER-087,40-64,Gastroenterología,Preferente,0.87,Híbrido,,,,0
+DER-088,18-39,Dermatología,Preferente,0.87,Híbrido,,,,0
+DER-089,18-39,Traumatología,Urgente,0.94,Híbrido,Pérdida de fuerza con compromiso de esfínteres,,,0
+DER-090,18-39,Dermatología,Preferente,0.84,Híbrido,,,,0
+DER-091,65+,Cardiología,Preferente,0.79,Híbrido,,,,0
+DER-092,65+,Cardiología,Preferente,0.84,Híbrido,,,,0
+DER-093,18-39,Traumatología,Regular,0.89,Híbrido,,,,0
+DER-094,18-39,Dermatología,Regular,0.86,Híbrido,,,,0
+DER-095,18-39,Salud mental,Urgente,0.94,Híbrido,Ideas de suicidio con plan,,,0
+DER-096,18-39,Traumatología,Preferente,0.84,Híbrido,,,,1
+DER-097,0-17,Traumatología,Regular,0.86,Híbrido,,,,0
+DER-098,0-17,Traumatología,Urgente,0.94,Híbrido,Pérdida de fuerza con compromiso de esfínteres,,,0
+DER-099,18-39,Gastroenterología,Regular,0.86,Híbrido,,,,0
+DER-100,18-39,Cardiología,Preferente,0.84,Híbrido,,,,1
+DER-101,65+,Traumatología,Regular,0.89,Híbrido,,,,0
+DER-102,40-64,Otra,Regular,0.89,Híbrido,,,,0
+DER-103,40-64,Salud mental,Preferente,0.84,Híbrido,,,,1
+DER-104,18-39,Dermatología,Preferente,0.87,Híbrido,,,,0
+DER-105,18-39,Cardiología,Preferente,0.84,Híbrido,,,,0
+DER-106,65+,Otra,Regular,0.45,Híbrido,,Especialidad sin evidencia directa en el texto,,0
+DER-107,65+,Traumatología,Preferente,0.87,Híbrido,,,,0
+DER-108,18-39,Dermatología,Regular,0.86,Híbrido,,,,0
+DER-109,18-39,Dermatología,Preferente,0.84,Híbrido,,,,0
+DER-110,65+,Gastroenterología,Preferente,0.84,Híbrido,,,,0
+DER-111,18-39,Otra,Regular,0.86,Híbrido,,,,0
+DER-112,40-64,Otra,Regular,0.89,Híbrido,,,,0
+DER-113,18-39,Gastroenterología,Regular,0.89,Híbrido,,,,0
+DER-114,18-39,Otra,Regular,0.86,Híbrido,,,,1
+DER-115,40-64,Cardiología,Preferente,0.84,Híbrido,,,,0
+DER-116,40-64,Gastroenterología,Regular,0.86,Híbrido,,,,0
+DER-117,40-64,Gastroenterología,Regular,0.86,Híbrido,,,,0
+DER-118,40-64,Dermatología,Urgente,0.94,Híbrido,Erupción con fiebre y ampollas en mucosas,,,0
+DER-119,65+,Traumatología,Regular,0.86,Híbrido,,,,1
+DER-120,65+,Cardiología,Preferente,0.84,Híbrido,,,,0

@@ -1,0 +1,121 @@
+derivacion_id,especialidad,urgencia,explicacion,confianza
+DER-001,Cardiología,Urgente,Palabra clave «dolor de pecho» asociada a prioridad Urgente. Se propone Cardiología.,0.64
+DER-002,Otra,Regular,"Sin palabras clave de urgencia; se encontró «Derivación desde atención primaria». Se propone Otra, Regular.",0.40
+DER-003,Salud mental,Regular,"Sin palabras clave de urgencia; se encontró «Estrés». Se propone Salud mental, Regular.",0.52
+DER-004,Traumatología,Preferente,Palabra clave «meses» asociada a prioridad Preferente. Se propone Traumatología.,0.64
+DER-005,Otra,Preferente,Palabra clave «progresiva» asociada a prioridad Preferente. Se propone Otra.,0.52
+DER-006,Gastroenterología,Urgente,Palabra clave «sangre» asociada a prioridad Urgente. Se propone Gastroenterología.,0.76
+DER-007,Gastroenterología,Preferente,Palabra clave «progresiva» asociada a prioridad Preferente. Se propone Gastroenterología.,0.76
+DER-008,Cardiología,Urgente,Palabra clave «dolor torácico» asociada a prioridad Urgente. Se propone Cardiología.,0.88
+DER-009,Dermatología,Urgente,Palabra clave «sangrado» asociada a prioridad Urgente. Se propone Dermatología.,0.64
+DER-010,Otra,Regular,"Sin palabras clave de urgencia; se encontró «Derivación desde atención primaria». Se propone Otra, Regular.",0.40
+DER-011,Cardiología,Urgente,Palabra clave «dolor de pecho» asociada a prioridad Urgente. Se propone Cardiología.,0.64
+DER-012,Salud mental,Regular,"Sin palabras clave de urgencia; se encontró «depresión». Se propone Salud mental, Regular.",0.52
+DER-013,Otra,Regular,"Sin palabras clave de urgencia; se encontró «Derivación desde atención primaria». Se propone Otra, Regular.",0.40
+DER-014,Dermatología,Urgente,Palabra clave «sangrado» asociada a prioridad Urgente. Se propone Dermatología.,0.64
+DER-015,Traumatología,Urgente,Palabra clave «sangrado» asociada a prioridad Urgente. Se propone Traumatología.,0.88
+DER-016,Traumatología,Preferente,Palabra clave «persistente» asociada a prioridad Preferente. Se propone Traumatología.,0.90
+DER-017,Salud mental,Regular,"Sin palabras clave de urgencia; se encontró «depresión». Se propone Salud mental, Regular.",0.52
+DER-018,Otra,Regular,"Sin palabras clave de urgencia; se encontró «Derivación desde atención primaria». Se propone Otra, Regular.",0.40
+DER-019,Dermatología,Regular,"Sin palabras clave de urgencia; se encontró «dermatitis». Se propone Dermatología, Regular.",0.52
+DER-020,Gastroenterología,Preferente,Palabra clave «meses» asociada a prioridad Preferente. Se propone Gastroenterología.,0.64
+DER-021,Salud mental,Regular,"Sin palabras clave de urgencia; se encontró «depresión». Se propone Salud mental, Regular.",0.52
+DER-022,Dermatología,Regular,"Sin palabras clave de urgencia; se encontró «Acné». Se propone Dermatología, Regular.",0.52
+DER-023,Dermatología,Urgente,Palabra clave «fiebre alta» asociada a prioridad Urgente. Se propone Dermatología.,0.76
+DER-024,Traumatología,Regular,"Sin palabras clave de urgencia; se encontró «rodilla». Se propone Traumatología, Regular.",0.52
+DER-025,Gastroenterología,Urgente,Palabra clave «sangrado» asociada a prioridad Urgente. Se propone Gastroenterología.,0.64
+DER-026,Cardiología,Urgente,Palabra clave «infarto» asociada a prioridad Urgente. Se propone Cardiología.,0.88
+DER-027,Gastroenterología,Regular,"Sin palabras clave de urgencia; se encontró «Deposiciones». Se propone Gastroenterología, Regular.",0.52
+DER-028,Salud mental,Regular,"Sin palabras clave de urgencia; se encontró «Estrés». Se propone Salud mental, Regular.",0.52
+DER-029,Gastroenterología,Urgente,Palabra clave «sangrado» asociada a prioridad Urgente. Se propone Gastroenterología.,0.64
+DER-030,Salud mental,Preferente,Palabra clave «meses» asociada a prioridad Preferente. Se propone Salud mental.,0.64
+DER-031,Salud mental,Regular,"Sin palabras clave de urgencia; se encontró «angustia». Se propone Salud mental, Regular.",0.52
+DER-032,Salud mental,Regular,"Sin palabras clave de urgencia; se encontró «Estrés». Se propone Salud mental, Regular.",0.52
+DER-033,Dermatología,Regular,"Sin palabras clave de urgencia; se encontró «dermatitis». Se propone Dermatología, Regular.",0.52
+DER-034,Gastroenterología,Urgente,Palabra clave «sangre» asociada a prioridad Urgente. Se propone Gastroenterología.,0.76
+DER-035,Traumatología,Urgente,Palabra clave «sangrado» asociada a prioridad Urgente. Se propone Traumatología.,0.88
+DER-036,Gastroenterología,Preferente,Palabra clave «meses» asociada a prioridad Preferente. Se propone Gastroenterología.,0.64
+DER-037,Traumatología,Regular,"Sin palabras clave de urgencia; se encontró «rodilla». Se propone Traumatología, Regular.",0.52
+DER-038,Otra,Preferente,Palabra clave «progresiva» asociada a prioridad Preferente. Se propone Otra.,0.52
+DER-039,Gastroenterología,Regular,"Sin palabras clave de urgencia; se encontró «Deposiciones». Se propone Gastroenterología, Regular.",0.52
+DER-040,Cardiología,Urgente,Palabra clave «opresivo» asociada a prioridad Urgente. Se propone Cardiología.,0.76
+DER-041,Traumatología,Preferente,Palabra clave «meses» asociada a prioridad Preferente. Se propone Traumatología.,0.64
+DER-042,Dermatología,Preferente,Palabra clave «no responde» asociada a prioridad Preferente. Se propone Dermatología.,0.64
+DER-043,Cardiología,Urgente,Palabra clave «infarto» asociada a prioridad Urgente. Se propone Cardiología.,0.88
+DER-044,Gastroenterología,Regular,"Sin palabras clave de urgencia; se encontró «colonoscopía». Se propone Gastroenterología, Regular.",0.52
+DER-045,Otra,Regular,"Sin palabras clave de urgencia; se encontró «Derivación desde atención primaria». Se propone Otra, Regular.",0.40
+DER-046,Cardiología,Regular,"Sin palabras clave de urgencia; se encontró «cardíaco». Se propone Cardiología, Regular.",0.64
+DER-047,Dermatología,Regular,"Sin palabras clave de urgencia; se encontró «Acné». Se propone Dermatología, Regular.",0.52
+DER-048,Cardiología,Preferente,Palabra clave «semanas» asociada a prioridad Preferente. Se propone Cardiología.,0.64
+DER-049,Traumatología,Urgente,Palabra clave «pérdida de fuerza» asociada a prioridad Urgente. Se propone Traumatología.,0.64
+DER-050,Otra,Regular,"Sin palabras clave de urgencia; se encontró «Derivación desde atención primaria». Se propone Otra, Regular.",0.40
+DER-051,Gastroenterología,Urgente,Palabra clave «sangrado» asociada a prioridad Urgente. Se propone Gastroenterología.,0.64
+DER-052,Otra,Regular,"Sin palabras clave de urgencia; se encontró «Derivación desde atención primaria». Se propone Otra, Regular.",0.40
+DER-053,Gastroenterología,Preferente,Palabra clave «progresiva» asociada a prioridad Preferente. Se propone Gastroenterología.,0.76
+DER-054,Gastroenterología,Urgente,Palabra clave «sangrado» asociada a prioridad Urgente. Se propone Gastroenterología.,0.64
+DER-055,Traumatología,Urgente,Palabra clave «pérdida de fuerza» asociada a prioridad Urgente. Se propone Traumatología.,0.64
+DER-056,Gastroenterología,Preferente,Palabra clave «meses» asociada a prioridad Preferente. Se propone Gastroenterología.,0.64
+DER-057,Cardiología,Urgente,Palabra clave «dolor de pecho» asociada a prioridad Urgente. Se propone Cardiología.,0.64
+DER-058,Gastroenterología,Preferente,Palabra clave «baja de peso» asociada a prioridad Preferente. Se propone Gastroenterología.,0.76
+DER-059,Cardiología,Urgente,Palabra clave «dolor torácico» asociada a prioridad Urgente. Se propone Cardiología.,0.88
+DER-060,Dermatología,Urgente,Palabra clave «fiebre alta» asociada a prioridad Urgente. Se propone Dermatología.,0.76
+DER-061,Dermatología,Urgente,Palabra clave «sangrado» asociada a prioridad Urgente. Se propone Dermatología.,0.64
+DER-062,Traumatología,Regular,"Sin palabras clave de urgencia; se encontró «codo». Se propone Traumatología, Regular.",0.52
+DER-063,Cardiología,Urgente,Palabra clave «dolor torácico» asociada a prioridad Urgente. Se propone Cardiología.,0.88
+DER-064,Otra,Regular,"Sin palabras clave de urgencia; se encontró «Derivación desde atención primaria». Se propone Otra, Regular.",0.40
+DER-065,Traumatología,Preferente,Palabra clave «persistente» asociada a prioridad Preferente. Se propone Traumatología.,0.90
+DER-066,Salud mental,Regular,"Sin palabras clave de urgencia; se encontró «angustia». Se propone Salud mental, Regular.",0.52
+DER-067,Traumatología,Preferente,Palabra clave «semanas» asociada a prioridad Preferente. Se propone Traumatología.,0.76
+DER-068,Gastroenterología,Regular,"Sin palabras clave de urgencia; se encontró «Deposiciones». Se propone Gastroenterología, Regular.",0.52
+DER-069,Traumatología,Urgente,Palabra clave «sangrado» asociada a prioridad Urgente. Se propone Traumatología.,0.88
+DER-070,Cardiología,Urgente,Palabra clave «opresivo» asociada a prioridad Urgente. Se propone Cardiología.,0.76
+DER-071,Salud mental,Preferente,Palabra clave «meses» asociada a prioridad Preferente. Se propone Salud mental.,0.64
+DER-072,Dermatología,Regular,"Sin palabras clave de urgencia; se encontró «dermatitis». Se propone Dermatología, Regular.",0.52
+DER-073,Otra,Regular,"Sin palabras clave de urgencia; se encontró «Derivación desde atención primaria». Se propone Otra, Regular.",0.40
+DER-074,Otra,Preferente,Palabra clave «meses» asociada a prioridad Preferente. Se propone Otra.,0.52
+DER-075,Traumatología,Preferente,Palabra clave «semanas» asociada a prioridad Preferente. Se propone Traumatología.,0.76
+DER-076,Traumatología,Regular,"Sin palabras clave de urgencia; se encontró «rodilla». Se propone Traumatología, Regular.",0.52
+DER-077,Cardiología,Urgente,Palabra clave «opresivo» asociada a prioridad Urgente. Se propone Cardiología.,0.76
+DER-078,Cardiología,Regular,"Sin palabras clave de urgencia; se encontró «cardíaco». Se propone Cardiología, Regular.",0.64
+DER-079,Otra,Preferente,Palabra clave «progresiva» asociada a prioridad Preferente. Se propone Otra.,0.52
+DER-080,Gastroenterología,Regular,"Sin palabras clave de urgencia; se encontró «colonoscopía». Se propone Gastroenterología, Regular.",0.52
+DER-081,Traumatología,Regular,"Sin palabras clave de urgencia; se encontró «codo». Se propone Traumatología, Regular.",0.52
+DER-082,Cardiología,Urgente,Palabra clave «infarto» asociada a prioridad Urgente. Se propone Cardiología.,0.88
+DER-083,Traumatología,Preferente,Palabra clave «meses» asociada a prioridad Preferente. Se propone Traumatología.,0.64
+DER-084,Traumatología,Urgente,Palabra clave «pérdida de fuerza» asociada a prioridad Urgente. Se propone Traumatología.,0.64
+DER-085,Salud mental,Regular,"Sin palabras clave de urgencia; se encontró «angustia». Se propone Salud mental, Regular.",0.52
+DER-086,Gastroenterología,Urgente,Palabra clave «sangre» asociada a prioridad Urgente. Se propone Gastroenterología.,0.76
+DER-087,Gastroenterología,Urgente,Palabra clave «sangrado» asociada a prioridad Urgente. Se propone Gastroenterología.,0.64
+DER-088,Dermatología,Preferente,Palabra clave «no responde» asociada a prioridad Preferente. Se propone Dermatología.,0.64
+DER-089,Traumatología,Urgente,Palabra clave «pérdida de fuerza» asociada a prioridad Urgente. Se propone Traumatología.,0.64
+DER-090,Dermatología,Urgente,Palabra clave «sangrado» asociada a prioridad Urgente. Se propone Dermatología.,0.64
+DER-091,Cardiología,Regular,"Sin palabras clave de urgencia; se encontró «cardíaco». Se propone Cardiología, Regular.",0.64
+DER-092,Cardiología,Regular,"Sin palabras clave de urgencia; se encontró «Hipertensión». Se propone Cardiología, Regular.",0.52
+DER-093,Otra,Preferente,Palabra clave «meses» asociada a prioridad Preferente. Se propone Otra.,0.52
+DER-094,Dermatología,Urgente,Palabra clave «sangrado» asociada a prioridad Urgente. Se propone Dermatología.,0.64
+DER-095,Otra,Regular,"Sin palabras clave de urgencia; se encontró «Derivación desde atención primaria». Se propone Otra, Regular.",0.40
+DER-096,Traumatología,Urgente,Palabra clave «pérdida de fuerza» asociada a prioridad Urgente. Se propone Traumatología.,0.64
+DER-097,Traumatología,Regular,"Sin palabras clave de urgencia; se encontró «codo». Se propone Traumatología, Regular.",0.52
+DER-098,Traumatología,Urgente,Palabra clave «pérdida de fuerza» asociada a prioridad Urgente. Se propone Traumatología.,0.64
+DER-099,Gastroenterología,Preferente,Palabra clave «baja de peso» asociada a prioridad Preferente. Se propone Gastroenterología.,0.76
+DER-100,Cardiología,Preferente,Palabra clave «semanas» asociada a prioridad Preferente. Se propone Cardiología.,0.64
+DER-101,Otra,Preferente,Palabra clave «meses» asociada a prioridad Preferente. Se propone Otra.,0.52
+DER-102,Otra,Regular,"Sin palabras clave de urgencia; se encontró «Derivación desde atención primaria». Se propone Otra, Regular.",0.40
+DER-103,Salud mental,Preferente,Palabra clave «meses» asociada a prioridad Preferente. Se propone Salud mental.,0.64
+DER-104,Dermatología,Preferente,Palabra clave «no responde» asociada a prioridad Preferente. Se propone Dermatología.,0.64
+DER-105,Cardiología,Regular,"Sin palabras clave de urgencia; se encontró «Hipertensión». Se propone Cardiología, Regular.",0.52
+DER-106,Otra,Regular,"Sin palabras clave de urgencia; se encontró «Derivación desde atención primaria». Se propone Otra, Regular.",0.40
+DER-107,Traumatología,Preferente,Palabra clave «persistente» asociada a prioridad Preferente. Se propone Traumatología.,0.90
+DER-108,Dermatología,Regular,"Sin palabras clave de urgencia; se encontró «Acné». Se propone Dermatología, Regular.",0.52
+DER-109,Dermatología,Urgente,Palabra clave «sangrado» asociada a prioridad Urgente. Se propone Dermatología.,0.64
+DER-110,Gastroenterología,Preferente,Palabra clave «progresiva» asociada a prioridad Preferente. Se propone Gastroenterología.,0.76
+DER-111,Otra,Regular,"Sin palabras clave de urgencia; se encontró «Derivación desde atención primaria». Se propone Otra, Regular.",0.40
+DER-112,Otra,Regular,"Sin palabras clave de urgencia; se encontró «Derivación desde atención primaria». Se propone Otra, Regular.",0.40
+DER-113,Gastroenterología,Regular,"Sin palabras clave de urgencia; se encontró «colonoscopía». Se propone Gastroenterología, Regular.",0.52
+DER-114,Otra,Regular,"Sin palabras clave de urgencia; se encontró «Derivación desde atención primaria». Se propone Otra, Regular.",0.40
+DER-115,Cardiología,Preferente,Palabra clave «semanas» asociada a prioridad Preferente. Se propone Cardiología.,0.64
+DER-116,Gastroenterología,Preferente,Palabra clave «baja de peso» asociada a prioridad Preferente. Se propone Gastroenterología.,0.76
+DER-117,Gastroenterología,Urgente,Palabra clave «sangrado» asociada a prioridad Urgente. Se propone Gastroenterología.,0.64
+DER-118,Dermatología,Urgente,Palabra clave «fiebre alta» asociada a prioridad Urgente. Se propone Dermatología.,0.76
+DER-119,Traumatología,Preferente,Palabra clave «semanas» asociada a prioridad Preferente. Se propone Traumatología.,0.76
+DER-120,Cardiología,Regular,"Sin palabras clave de urgencia; se encontró «Hipertensión». Se propone Cardiología, Regular.",0.52

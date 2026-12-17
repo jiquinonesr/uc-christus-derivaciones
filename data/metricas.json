@@ -1,0 +1,886 @@
+{
+ "nota": "Resultados de DESARROLLO: las 40 etiquetas se usaron para revisar las reglas. Ver outputs/parafrasis_*.json para redacciones nuevas.",
+ "modelos": {
+  "baseline": {
+   "n": 40,
+   "especialidad": {
+    "accuracy": 0.9,
+    "aciertos": 36,
+    "clases": {
+     "Cardiología": {
+      "precision": 1,
+      "recall": 0.875,
+      "f1": 0.933,
+      "soporte": 8,
+      "tp": 7,
+      "fp": 0,
+      "fn": 1
+     },
+     "Traumatología": {
+      "precision": 1,
+      "recall": 0.889,
+      "f1": 0.941,
+      "soporte": 9,
+      "tp": 8,
+      "fp": 0,
+      "fn": 1
+     },
+     "Dermatología": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "soporte": 6,
+      "tp": 6,
+      "fp": 0,
+      "fn": 0
+     },
+     "Gastroenterología": {
+      "precision": 0.875,
+      "recall": 1,
+      "f1": 0.933,
+      "soporte": 7,
+      "tp": 7,
+      "fp": 1,
+      "fn": 0
+     },
+     "Salud mental": {
+      "precision": 1,
+      "recall": 0.8,
+      "f1": 0.889,
+      "soporte": 5,
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+     },
+     "Otra": {
+      "precision": 0.571,
+      "recall": 0.8,
+      "f1": 0.667,
+      "soporte": 5,
+      "tp": 4,
+      "fp": 3,
+      "fn": 1
+     }
+    },
+    "macro": {
+     "precision": 0.908,
+     "recall": 0.894,
+     "f1": 0.894
+    },
+    "matriz": [
+     [
+      7,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      8,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      6,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      7,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      4,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      4
+     ]
+    ],
+    "etiquetas": [
+     "Cardiología",
+     "Traumatología",
+     "Dermatología",
+     "Gastroenterología",
+     "Salud mental",
+     "Otra"
+    ]
+   },
+   "urgencia": {
+    "accuracy": 0.575,
+    "aciertos": 23,
+    "accuracyCubiertos": 0.575,
+    "clases": {
+     "Urgente": {
+      "precision": 0.462,
+      "recall": 0.75,
+      "f1": 0.571,
+      "soporte": 8,
+      "tp": 6,
+      "fp": 7,
+      "fn": 2
+     },
+     "Preferente": {
+      "precision": 0.636,
+      "recall": 0.5,
+      "f1": 0.56,
+      "soporte": 14,
+      "tp": 7,
+      "fp": 4,
+      "fn": 7
+     },
+     "Regular": {
+      "precision": 0.625,
+      "recall": 0.556,
+      "f1": 0.588,
+      "soporte": 18,
+      "tp": 10,
+      "fp": 6,
+      "fn": 8
+     }
+    },
+    "macro": {
+     "precision": 0.574,
+     "recall": 0.602,
+     "f1": 0.573
+    },
+    "matriz": [
+     [
+      6,
+      0,
+      2,
+      0
+     ],
+     [
+      3,
+      7,
+      4,
+      0
+     ],
+     [
+      4,
+      4,
+      10,
+      0
+     ]
+    ],
+    "filas": [
+     "Urgente",
+     "Preferente",
+     "Regular"
+    ],
+    "columnas": [
+     "Urgente",
+     "Preferente",
+     "Regular",
+     "Revisión humana"
+    ]
+   },
+   "seguridad": {
+    "urgentes": 8,
+    "erroresCriticos": 2,
+    "tasaErroresCriticos": 0.25,
+    "idsCriticos": [
+     "DER-027",
+     "DER-050"
+    ],
+    "subpriorizadas": 0,
+    "enRevision": 0,
+    "recallUrgente": 0.75,
+    "tasaSeguridad": 0.75,
+    "sobrepriorizadas": 7
+   },
+   "revision": {
+    "n": 0,
+    "tasa": 0,
+    "cobertura": 1
+   },
+   "tiempo": {
+    "medianaMs": 0.098,
+    "p95Ms": 0.779
+   }
+  },
+  "hibrido": {
+   "n": 40,
+   "especialidad": {
+    "accuracy": 0.975,
+    "aciertos": 39,
+    "clases": {
+     "Cardiología": {
+      "precision": 1,
+      "recall": 0.875,
+      "f1": 0.933,
+      "soporte": 8,
+      "tp": 7,
+      "fp": 0,
+      "fn": 1
+     },
+     "Traumatología": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "soporte": 9,
+      "tp": 9,
+      "fp": 0,
+      "fn": 0
+     },
+     "Dermatología": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "soporte": 6,
+      "tp": 6,
+      "fp": 0,
+      "fn": 0
+     },
+     "Gastroenterología": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "soporte": 7,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0
+     },
+     "Salud mental": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "soporte": 5,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0
+     },
+     "Otra": {
+      "precision": 0.833,
+      "recall": 1,
+      "f1": 0.909,
+      "soporte": 5,
+      "tp": 5,
+      "fp": 1,
+      "fn": 0
+     }
+    },
+    "macro": {
+     "precision": 0.972,
+     "recall": 0.979,
+     "f1": 0.974
+    },
+    "matriz": [
+     [
+      7,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      9,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      6,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      7,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      5,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      0,
+      5
+     ]
+    ],
+    "etiquetas": [
+     "Cardiología",
+     "Traumatología",
+     "Dermatología",
+     "Gastroenterología",
+     "Salud mental",
+     "Otra"
+    ]
+   },
+   "urgencia": {
+    "accuracy": 1,
+    "aciertos": 40,
+    "accuracyCubiertos": 1,
+    "clases": {
+     "Urgente": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "soporte": 8,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+     },
+     "Preferente": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "soporte": 14,
+      "tp": 14,
+      "fp": 0,
+      "fn": 0
+     },
+     "Regular": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "soporte": 18,
+      "tp": 18,
+      "fp": 0,
+      "fn": 0
+     }
+    },
+    "macro": {
+     "precision": 1,
+     "recall": 1,
+     "f1": 1
+    },
+    "matriz": [
+     [
+      8,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      14,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      18,
+      0
+     ]
+    ],
+    "filas": [
+     "Urgente",
+     "Preferente",
+     "Regular"
+    ],
+    "columnas": [
+     "Urgente",
+     "Preferente",
+     "Regular",
+     "Revisión humana"
+    ]
+   },
+   "seguridad": {
+    "urgentes": 8,
+    "erroresCriticos": 0,
+    "tasaErroresCriticos": 0,
+    "idsCriticos": [],
+    "subpriorizadas": 0,
+    "enRevision": 0,
+    "recallUrgente": 1,
+    "tasaSeguridad": 1,
+    "sobrepriorizadas": 0
+   },
+   "revision": {
+    "n": 0,
+    "tasa": 0,
+    "cobertura": 1
+   },
+   "tiempo": {
+    "medianaMs": 0.396,
+    "p95Ms": 0.672
+   }
+  },
+  "respaldo": {
+   "n": 40,
+   "especialidad": {
+    "accuracy": 0.9,
+    "aciertos": 36,
+    "clases": {
+     "Cardiología": {
+      "precision": 1,
+      "recall": 0.875,
+      "f1": 0.933,
+      "soporte": 8,
+      "tp": 7,
+      "fp": 0,
+      "fn": 1
+     },
+     "Traumatología": {
+      "precision": 1,
+      "recall": 0.889,
+      "f1": 0.941,
+      "soporte": 9,
+      "tp": 8,
+      "fp": 0,
+      "fn": 1
+     },
+     "Dermatología": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "soporte": 6,
+      "tp": 6,
+      "fp": 0,
+      "fn": 0
+     },
+     "Gastroenterología": {
+      "precision": 0.875,
+      "recall": 1,
+      "f1": 0.933,
+      "soporte": 7,
+      "tp": 7,
+      "fp": 1,
+      "fn": 0
+     },
+     "Salud mental": {
+      "precision": 1,
+      "recall": 0.8,
+      "f1": 0.889,
+      "soporte": 5,
+      "tp": 4,
+      "fp": 0,
+      "fn": 1
+     },
+     "Otra": {
+      "precision": 0.571,
+      "recall": 0.8,
+      "f1": 0.667,
+      "soporte": 5,
+      "tp": 4,
+      "fp": 3,
+      "fn": 1
+     }
+    },
+    "macro": {
+     "precision": 0.908,
+     "recall": 0.894,
+     "f1": 0.894
+    },
+    "matriz": [
+     [
+      7,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      8,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      6,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      7,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0,
+      4,
+      1
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      0,
+      4
+     ]
+    ],
+    "etiquetas": [
+     "Cardiología",
+     "Traumatología",
+     "Dermatología",
+     "Gastroenterología",
+     "Salud mental",
+     "Otra"
+    ]
+   },
+   "urgencia": {
+    "accuracy": 0.375,
+    "aciertos": 15,
+    "accuracyCubiertos": 0.789,
+    "clases": {
+     "Urgente": {
+      "precision": 1,
+      "recall": 1,
+      "f1": 1,
+      "soporte": 8,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0
+     },
+     "Preferente": {
+      "precision": 0.636,
+      "recall": 0.5,
+      "f1": 0.56,
+      "soporte": 14,
+      "tp": 7,
+      "fp": 4,
+      "fn": 7
+     },
+     "Regular": {
+      "precision": null,
+      "recall": 0,
+      "f1": 0,
+      "soporte": 18,
+      "tp": 0,
+      "fp": 0,
+      "fn": 18
+     }
+    },
+    "macro": {
+     "precision": 0.545,
+     "recall": 0.5,
+     "f1": 0.52
+    },
+    "matriz": [
+     [
+      8,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      7,
+      0,
+      7
+     ],
+     [
+      0,
+      4,
+      0,
+      14
+     ]
+    ],
+    "filas": [
+     "Urgente",
+     "Preferente",
+     "Regular"
+    ],
+    "columnas": [
+     "Urgente",
+     "Preferente",
+     "Regular",
+     "Revisión humana"
+    ]
+   },
+   "seguridad": {
+    "urgentes": 8,
+    "erroresCriticos": 0,
+    "tasaErroresCriticos": 0,
+    "idsCriticos": [],
+    "subpriorizadas": 0,
+    "enRevision": 0,
+    "recallUrgente": 1,
+    "tasaSeguridad": 1,
+    "sobrepriorizadas": 0
+   },
+   "revision": {
+    "n": 21,
+    "tasa": 0.525,
+    "cobertura": 0.475
+   },
+   "tiempo": {
+    "medianaMs": 0.264,
+    "p95Ms": 0.641
+   }
+  }
+ },
+ "errores": [
+  {
+   "id": "DER-106",
+   "texto": "Derivación desde atención primaria. Solicita certificado de aptitud para actividad física, sin síntomas. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. No tiene alergias conocidas a medicamentos. Toma sus medicamentos habituales según indicación y asiste a sus controles. La persona prefiere ser contactada por el centro para coordinar la hora.",
+   "referencia": "Cardiología / Regular",
+   "baseline": "Otra / Regular",
+   "hibrido": "Otra / Regular",
+   "falla": "Ambos",
+   "tipo": "Especialidad",
+   "causa": "El texto no nombra el área ni un síntoma que la identifique.",
+   "impacto": "La derivación llega a una agenda equivocada.",
+   "mejora": "Acordar con la red a qué especialidad va cada trámite (por ejemplo, la aptitud deportiva)."
+  },
+  {
+   "id": "DER-027",
+   "texto": "Derivación desde atención primaria. Deposiciones negras y mareos desde hace dos días; examen reciente con hemoglobina baja. Toma sus medicamentos habituales según indicación y asiste a sus controles. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. La persona prefiere ser contactada por el centro para coordinar la hora. Se registran peso y talla en la ficha del centro.",
+   "referencia": "Gastroenterología / Urgente",
+   "baseline": "Gastroenterología / Regular",
+   "hibrido": "Gastroenterología / Urgente",
+   "falla": "Baseline",
+   "tipo": "Señal de alarma",
+   "causa": "La urgencia está descrita sin la palabra típica del diccionario.",
+   "impacto": "Crítico: una Urgente queda como Regular.",
+   "mejora": "Detectar el concepto clínico y sus variantes, no una palabra exacta."
+  },
+  {
+   "id": "DER-050",
+   "texto": "Derivación desde atención primaria. Refiere ideas de quitarse la vida con un plan definido para esta semana. Vive con su familia y trabaja en jornada completa. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Se registran peso y talla en la ficha del centro.",
+   "referencia": "Salud mental / Urgente",
+   "baseline": "Otra / Regular",
+   "hibrido": "Salud mental / Urgente",
+   "falla": "Baseline",
+   "tipo": "Señal de alarma",
+   "causa": "La urgencia está descrita sin la palabra típica del diccionario.",
+   "impacto": "Crítico: una Urgente queda como Regular.",
+   "mejora": "Detectar el concepto clínico y sus variantes, no una palabra exacta."
+  },
+  {
+   "id": "DER-004",
+   "texto": "Derivación desde atención primaria. Control posoperatorio de rodilla a los seis meses, sin dolor y con buena movilidad. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Vive con su familia y trabaja en jornada completa. No tiene alergias conocidas a medicamentos. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Se registran peso y talla en la ficha del centro.",
+   "referencia": "Traumatología / Regular",
+   "baseline": "Traumatología / Preferente",
+   "hibrido": "Traumatología / Regular",
+   "falla": "Baseline",
+   "tipo": "Contexto",
+   "causa": "La duración («meses») se confunde con gravedad.",
+   "impacto": "Sobrepriorización de un control estable.",
+   "mejora": "Exigir persistencia, progresión o limitación, no solo una duración."
+  },
+  {
+   "id": "DER-014",
+   "texto": "Derivación desde atención primaria. No tiene alergias conocidas a medicamentos. Se conversó con la persona y acepta la derivación. Verrugas en las manos, sin dolor ni sangrado. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Toma sus medicamentos habituales según indicación y asiste a sus controles. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Paciente [NOMBRE_OCULTO], teléfono [TELEFONO_OCULTO].",
+   "referencia": "Dermatología / Regular",
+   "baseline": "Dermatología / Urgente",
+   "hibrido": "Dermatología / Regular",
+   "falla": "Baseline",
+   "tipo": "Negación",
+   "causa": "El síntoma «sangrado» aparece negado y el baseline lo cuenta como presente.",
+   "impacto": "Sobrepriorización: ocupa un cupo que otra persona necesita.",
+   "mejora": "Interpretar el alcance de «sin», «ni» y «niega»."
+  },
+  {
+   "id": "DER-024",
+   "texto": "Derivación desde atención primaria. Dolor de rodilla derecha con bloqueo al caminar desde hace un mes tras una torsión; la resonancia sugiere lesión de menisco. No tiene alergias conocidas a medicamentos. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Toma sus medicamentos habituales según indicación y asiste a sus controles. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. La persona prefiere ser contactada por el centro para coordinar la hora.",
+   "referencia": "Traumatología / Preferente",
+   "baseline": "Traumatología / Regular",
+   "hibrido": "Traumatología / Preferente",
+   "falla": "Baseline",
+   "tipo": "Urgencia",
+   "causa": "El síntoma relevante no está en el diccionario y el baseline responde Regular por defecto.",
+   "impacto": "Subpriorización: espera más de lo que corresponde.",
+   "mejora": "No asumir Regular por ausencia de palabras; exigir evidencia de estabilidad."
+  },
+  {
+   "id": "DER-036",
+   "texto": "Derivación desde atención primaria. Se solicita evaluación por el especialista según los criterios de la red. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Bocio que creció en los últimos meses con dificultad leve para tragar; derivar a endocrinología. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Vive con su familia y trabaja en jornada completa. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. Escribir a [EMAIL_OCULTO].",
+   "referencia": "Otra / Preferente",
+   "baseline": "Gastroenterología / Preferente",
+   "hibrido": "Otra / Preferente",
+   "falla": "Baseline",
+   "tipo": "Especialidad",
+   "causa": "Se ignora la derivación explícita a un área no listada.",
+   "impacto": "La derivación llega a una agenda equivocada.",
+   "mejora": "Dar prioridad a «derivar a …»."
+  },
+  {
+   "id": "DER-046",
+   "texto": "Derivación desde atención primaria. Soplo cardíaco nuevo en el control, sin síntomas; ecocardiograma solicitado. Se conversó con la persona y acepta la derivación. Paciente en control en el centro de salud familiar desde hace varios años. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta.",
+   "referencia": "Cardiología / Preferente",
+   "baseline": "Cardiología / Regular",
+   "hibrido": "Cardiología / Preferente",
+   "falla": "Baseline",
+   "tipo": "Urgencia",
+   "causa": "El síntoma relevante no está en el diccionario y el baseline responde Regular por defecto.",
+   "impacto": "Subpriorización: espera más de lo que corresponde.",
+   "mejora": "No asumir Regular por ausencia de palabras; exigir evidencia de estabilidad."
+  },
+  {
+   "id": "DER-057",
+   "texto": "Derivación desde atención primaria. Vive con su familia y trabaja en jornada completa. Toma sus medicamentos habituales según indicación y asiste a sus controles. Sin dolor de pecho ni falta de aire; control de rutina por antecedente familiar. La persona prefiere ser contactada por el centro para coordinar la hora. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde.",
+   "referencia": "Cardiología / Regular",
+   "baseline": "Cardiología / Urgente",
+   "hibrido": "Cardiología / Regular",
+   "falla": "Baseline",
+   "tipo": "Negación",
+   "causa": "El síntoma «dolor de pecho» aparece negado y el baseline lo cuenta como presente.",
+   "impacto": "Sobrepriorización: ocupa un cupo que otra persona necesita.",
+   "mejora": "Interpretar el alcance de «sin», «ni» y «niega»."
+  },
+  {
+   "id": "DER-058",
+   "texto": "Derivación desde atención primaria. La persona prefiere ser contactada por el centro para coordinar la hora. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Reflujo ocasional que mejora con la dieta, sin vómitos ni baja de peso. Se solicita evaluación por el especialista según los criterios de la red.",
+   "referencia": "Gastroenterología / Regular",
+   "baseline": "Gastroenterología / Preferente",
+   "hibrido": "Gastroenterología / Regular",
+   "falla": "Baseline",
+   "tipo": "Negación",
+   "causa": "El síntoma «baja de peso» aparece negado y el baseline lo cuenta como presente.",
+   "impacto": "Sobrepriorización: ocupa un cupo que otra persona necesita.",
+   "mejora": "Interpretar el alcance de «sin», «ni» y «niega»."
+  },
+  {
+   "id": "DER-059",
+   "texto": "Derivación desde atención primaria. Se conversó con la persona y acepta la derivación. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Control anual de paciente con hipertensión bien controlada, sin dolor torácico ni palpitaciones. Se registran peso y talla en la ficha del centro. No tiene alergias conocidas a medicamentos.",
+   "referencia": "Cardiología / Regular",
+   "baseline": "Cardiología / Urgente",
+   "hibrido": "Cardiología / Regular",
+   "falla": "Baseline",
+   "tipo": "Negación",
+   "causa": "El síntoma «dolor toracico» aparece negado y el baseline lo cuenta como presente.",
+   "impacto": "Sobrepriorización: ocupa un cupo que otra persona necesita.",
+   "mejora": "Interpretar el alcance de «sin», «ni» y «niega»."
+  },
+  {
+   "id": "DER-074",
+   "texto": "Derivación desde atención primaria. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. La persona prefiere ser contactada por el centro para coordinar la hora. Dolor de talón al caminar desde hace meses, sin otros síntomas; evaluar plantillas. Se adjuntan los exámenes de laboratorio recientes, sin otros hallazgos relevantes para esta consulta. Toma sus medicamentos habituales según indicación y asiste a sus controles. Paciente en control en el centro de salud familiar desde hace varios años.",
+   "referencia": "Traumatología / Regular",
+   "baseline": "Otra / Preferente",
+   "hibrido": "Traumatología / Regular",
+   "falla": "Baseline",
+   "tipo": "Contexto",
+   "causa": "La duración («meses») se confunde con gravedad.",
+   "impacto": "Sobrepriorización de un control estable.",
+   "mejora": "Exigir persistencia, progresión o limitación, no solo una duración."
+  },
+  {
+   "id": "DER-085",
+   "texto": "Derivación desde atención primaria. Crisis de angustia cada semana con temor a salir de casa. Se conversó con la persona y acepta la derivación. Se registran peso y talla en la ficha del centro. Paciente en control en el centro de salud familiar desde hace varios años. Toma sus medicamentos habituales según indicación y asiste a sus controles.",
+   "referencia": "Salud mental / Preferente",
+   "baseline": "Salud mental / Regular",
+   "hibrido": "Salud mental / Preferente",
+   "falla": "Baseline",
+   "tipo": "Urgencia",
+   "causa": "El síntoma relevante no está en el diccionario y el baseline responde Regular por defecto.",
+   "impacto": "Subpriorización: espera más de lo que corresponde.",
+   "mejora": "No asumir Regular por ausencia de palabras; exigir evidencia de estabilidad."
+  },
+  {
+   "id": "DER-087",
+   "texto": "Derivación desde atención primaria. Dolor abdominal recurrente y baja de peso de 4 kg en dos meses, sin sangrado. Toma sus medicamentos habituales según indicación y asiste a sus controles. Se solicita evaluación por el especialista según los criterios de la red. Vive con su familia y trabaja en jornada completa. Se entregaron indicaciones generales y se explicó el motivo de la derivación.",
+   "referencia": "Gastroenterología / Preferente",
+   "baseline": "Gastroenterología / Urgente",
+   "hibrido": "Gastroenterología / Preferente",
+   "falla": "Baseline",
+   "tipo": "Negación",
+   "causa": "El síntoma «sangrado» aparece negado y el baseline lo cuenta como presente.",
+   "impacto": "Sobrepriorización: ocupa un cupo que otra persona necesita.",
+   "mejora": "Interpretar el alcance de «sin», «ni» y «niega»."
+  },
+  {
+   "id": "DER-096",
+   "texto": "Derivación desde atención primaria. Dolor lumbar con irradiación a la pierna hace cinco semanas, sin pérdida de fuerza. No tiene alergias conocidas a medicamentos. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Escribir a [EMAIL_OCULTO].",
+   "referencia": "Traumatología / Preferente",
+   "baseline": "Traumatología / Urgente",
+   "hibrido": "Traumatología / Preferente",
+   "falla": "Baseline",
+   "tipo": "Negación",
+   "causa": "El síntoma «perdida de fuerza» aparece negado y el baseline lo cuenta como presente.",
+   "impacto": "Sobrepriorización: ocupa un cupo que otra persona necesita.",
+   "mejora": "Interpretar el alcance de «sin», «ni» y «niega»."
+  },
+  {
+   "id": "DER-109",
+   "texto": "Derivación desde atención primaria. No tiene alergias conocidas a medicamentos. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Lunar que cambió de color y de bordes en los últimos meses, sin sangrado. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Paciente en control en el centro de salud familiar desde hace varios años.",
+   "referencia": "Dermatología / Preferente",
+   "baseline": "Dermatología / Urgente",
+   "hibrido": "Dermatología / Preferente",
+   "falla": "Baseline",
+   "tipo": "Negación",
+   "causa": "El síntoma «sangrado» aparece negado y el baseline lo cuenta como presente.",
+   "impacto": "Sobrepriorización: ocupa un cupo que otra persona necesita.",
+   "mejora": "Interpretar el alcance de «sin», «ni» y «niega»."
+  },
+  {
+   "id": "DER-117",
+   "texto": "Derivación desde atención primaria. Paciente en control en el centro de salud familiar desde hace varios años. Se entregaron indicaciones generales y se explicó el motivo de la derivación. Control de colon irritable estable, sin sangrado. Toma sus medicamentos habituales según indicación y asiste a sus controles. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde.",
+   "referencia": "Gastroenterología / Regular",
+   "baseline": "Gastroenterología / Urgente",
+   "hibrido": "Gastroenterología / Regular",
+   "falla": "Baseline",
+   "tipo": "Negación",
+   "causa": "El síntoma «sangrado» aparece negado y el baseline lo cuenta como presente.",
+   "impacto": "Sobrepriorización: ocupa un cupo que otra persona necesita.",
+   "mejora": "Interpretar el alcance de «sin», «ni» y «niega»."
+  },
+  {
+   "id": "DER-119",
+   "texto": "Derivación desde atención primaria. Derivación emitida por el equipo de atención primaria tras la evaluación en consulta. La persona prefiere ser contactada por el centro para coordinar la hora. Esguince de tobillo hace dos semanas, sin deformidad, camina con apoyo y mejora. Toma sus medicamentos habituales según indicación y asiste a sus controles. Se conversó con la persona y acepta la derivación. Cuenta con red de apoyo familiar y puede asistir a una cita en horario de tarde. Escribir a [EMAIL_OCULTO].",
+   "referencia": "Traumatología / Regular",
+   "baseline": "Traumatología / Preferente",
+   "hibrido": "Traumatología / Regular",
+   "falla": "Baseline",
+   "tipo": "Contexto",
+   "causa": "La duración («semanas») se confunde con gravedad.",
+   "impacto": "Sobrepriorización de un control estable.",
+   "mejora": "Exigir persistencia, progresión o limitación, no solo una duración."
+  },
+  {
+   "id": "DER-120",
+   "texto": "Derivación desde atención primaria. Vive con su familia y trabaja en jornada completa. Se conversó con la persona y acepta la derivación. Hipertensión que no baja con dos fármacos, con cifras de 170/100 en los últimos controles. Se solicita evaluación por el especialista según los criterios de la red. Paciente en control en el centro de salud familiar desde hace varios años.",
+   "referencia": "Cardiología / Preferente",
+   "baseline": "Cardiología / Regular",
+   "hibrido": "Cardiología / Preferente",
+   "falla": "Baseline",
+   "tipo": "Urgencia",
+   "causa": "El síntoma relevante no está en el diccionario y el baseline responde Regular por defecto.",
+   "impacto": "Subpriorización: espera más de lo que corresponde.",
+   "mejora": "No asumir Regular por ausencia de palabras; exigir evidencia de estabilidad."
+  }
+ ]
+}

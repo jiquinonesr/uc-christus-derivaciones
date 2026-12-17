@@ -1,0 +1,16 @@
+{
+  "name": "uc-christus-derivaciones",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prototipo de apoyo a la gestión de derivaciones. Datos 100 % ficticios. Sin dependencias.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "pipeline": "node scripts/run_pipeline.js",
+    "evaluar": "node scripts/run_evaluation.js",
+    "parafrasis": "node scripts/run_parafrasis.js",
+    "build": "node scripts/build_html.js",
+    "test": "node scripts/run_tests.js",
+    "start": "node scripts/servir.js",
+    "todo": "node scripts/run_pipeline.js && node scripts/run_evaluation.js && node scripts/build_html.js && node scripts/run_tests.js && node scripts/build_html.js"
+  }
+}

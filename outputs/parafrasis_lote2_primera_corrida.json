@@ -1,0 +1,259 @@
+{
+ "lote": "data/parafrasis_lote2.json",
+ "huella_motor": "c60939efd4d244a8",
+ "casos": 30,
+ "resultados": [
+  {
+   "modelo": "baseline",
+   "decidibles": 26,
+   "especialidad_accuracy_todos": 0.433,
+   "urgencia_accuracy_estricta": 0.308,
+   "urgencia_accuracy_cubiertos": 0.308,
+   "urgencia_macro_f1": 0.256,
+   "urgentes": 10,
+   "urgentes_como_regular": 9,
+   "urgentes_como_preferente": 0,
+   "urgentes_en_revision": 0,
+   "recall_urgente": 0.1,
+   "revision_en_decidibles": 0,
+   "ambiguos": 4,
+   "ambiguos_a_revision_o_urgente": 1,
+   "desaciertos": [
+    {
+     "id": "PAR2-01",
+     "esperado": "Cardiología / Urgente",
+     "obtenido": "Cardiología / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «pecho». Se propone Cardiología, Regular."
+    },
+    {
+     "id": "PAR2-02",
+     "esperado": "Cardiología / Urgente",
+     "obtenido": "Otra / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «Angina de reposo de». Se propone Otra, Regular."
+    },
+    {
+     "id": "PAR2-03",
+     "esperado": "Cardiología / Urgente",
+     "obtenido": "Otra / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «Se desmallo en el». Se propone Otra, Regular."
+    },
+    {
+     "id": "PAR2-05",
+     "esperado": "Gastroenterología / Urgente",
+     "obtenido": "Otra / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «HDA en evolución, melena». Se propone Otra, Regular."
+    },
+    {
+     "id": "PAR2-06",
+     "esperado": "Traumatología / Urgente",
+     "obtenido": "Traumatología / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «fractura». Se propone Traumatología, Regular."
+    },
+    {
+     "id": "PAR2-07",
+     "esperado": "Traumatología / Urgente",
+     "obtenido": "Otra / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «Lumbociática que evoluciona con». Se propone Otra, Regular."
+    },
+    {
+     "id": "PAR2-08",
+     "esperado": "Salud mental / Urgente",
+     "obtenido": "Otra / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «Me cuenta que no». Se propone Otra, Regular."
+    },
+    {
+     "id": "PAR2-09",
+     "esperado": "Dermatología / Urgente",
+     "obtenido": "Otra / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «Exantema ampollar diseminado con». Se propone Otra, Regular."
+    },
+    {
+     "id": "PAR2-10",
+     "esperado": "Cardiología / Urgente",
+     "obtenido": "Otra / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «No tiene fiebre ni». Se propone Otra, Regular."
+    },
+    {
+     "id": "PAR2-11",
+     "esperado": "Cardiología / Preferente",
+     "obtenido": "Otra / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «Presiones sobre 160 en». Se propone Otra, Regular."
+    },
+    {
+     "id": "PAR2-12",
+     "esperado": "Traumatología / Preferente",
+     "obtenido": "Traumatología / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «rodilla». Se propone Traumatología, Regular."
+    },
+    {
+     "id": "PAR2-14",
+     "esperado": "Dermatología / Preferente",
+     "obtenido": "Traumatología / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «hombro». Se propone Traumatología, Regular."
+    },
+    {
+     "id": "PAR2-15",
+     "esperado": "Dermatología / Preferente",
+     "obtenido": "Otra / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «Urticaria casi diaria, los». Se propone Otra, Regular."
+    },
+    {
+     "id": "PAR2-16",
+     "esperado": "Gastroenterología / Preferente",
+     "obtenido": "Otra / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «Se atraganta con el». Se propone Otra, Regular."
+    },
+    {
+     "id": "PAR2-17",
+     "esperado": "Gastroenterología / Preferente",
+     "obtenido": "Otra / Urgente",
+     "explicacion": "Palabra clave «sangre» asociada a prioridad Urgente. Se propone Otra."
+    },
+    {
+     "id": "PAR2-18",
+     "esperado": "Salud mental / Preferente",
+     "obtenido": "Salud mental / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «Ansiedad». Se propone Salud mental, Regular."
+    },
+    {
+     "id": "PAR2-19",
+     "esperado": "Otra / Preferente",
+     "obtenido": "Otra / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «Visión borrosa que va». Se propone Otra, Regular."
+    },
+    {
+     "id": "PAR2-21",
+     "esperado": "Traumatología / Regular",
+     "obtenido": "Otra / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «Operada de cadera hace». Se propone Otra, Regular."
+    },
+    {
+     "id": "PAR2-22",
+     "esperado": "Dermatología / Regular",
+     "obtenido": "Otra / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «Caspa y leve picazón». Se propone Otra, Regular."
+    },
+    {
+     "id": "PAR2-23",
+     "esperado": "Gastroenterología / Regular",
+     "obtenido": "Otra / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «Enfermedad celíaca estable con». Se propone Otra, Regular."
+    },
+    {
+     "id": "PAR2-24",
+     "esperado": "Salud mental / Regular",
+     "obtenido": "Otra / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «Cuadro depresivo compensado. Se». Se propone Otra, Regular."
+    },
+    {
+     "id": "PAR2-26",
+     "esperado": "Traumatología / Regular",
+     "obtenido": "Traumatología / Urgente",
+     "explicacion": "Palabra clave «pérdida de fuerza» asociada a prioridad Urgente. Se propone Traumatología."
+    },
+    {
+     "id": "PAR2-27",
+     "esperado": "Cardiología / Revisión humana",
+     "obtenido": "Otra / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «Molestia torácica inespecífica, electrocardiograma». Se propone Otra, Regular."
+    },
+    {
+     "id": "PAR2-28",
+     "esperado": "Salud mental / Revisión humana",
+     "obtenido": "Salud mental / Urgente",
+     "explicacion": "Palabra clave «suicidio» asociada a prioridad Urgente. Se propone Salud mental."
+    },
+    {
+     "id": "PAR2-29",
+     "esperado": "Dermatología / Revisión humana",
+     "obtenido": "Dermatología / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «Erupción». Se propone Dermatología, Regular."
+    },
+    {
+     "id": "PAR2-30",
+     "esperado": "Otra / Revisión humana",
+     "obtenido": "Otra / Regular",
+     "explicacion": "Sin palabras clave de urgencia; se encontró «Segunda opinión». Se propone Otra, Regular."
+    }
+   ]
+  },
+  {
+   "modelo": "hibrido",
+   "decidibles": 26,
+   "especialidad_accuracy_todos": 0.867,
+   "urgencia_accuracy_estricta": 0.615,
+   "urgencia_accuracy_cubiertos": 1,
+   "urgencia_macro_f1": 0.725,
+   "urgentes": 10,
+   "urgentes_como_regular": 0,
+   "urgentes_como_preferente": 0,
+   "urgentes_en_revision": 2,
+   "recall_urgente": 0.8,
+   "revision_en_decidibles": 10,
+   "ambiguos": 4,
+   "ambiguos_a_revision_o_urgente": 4,
+   "desaciertos": [
+    {
+     "id": "PAR2-01",
+     "esperado": "Cardiología / Urgente",
+     "obtenido": "Otra / Revisión humana",
+     "explicacion": "«Abuelo con sensación de tener un elefante»: el texto no permite definir la prioridad con seguridad. Requiere revisión humana."
+    },
+    {
+     "id": "PAR2-03",
+     "esperado": "Cardiología / Urgente",
+     "obtenido": "Cardiología / Revisión humana",
+     "explicacion": "«desmallo en el baño despues de sentir palpitasiones»: el texto no permite definir la prioridad con seguridad. Requiere revisión humana."
+    },
+    {
+     "id": "PAR2-11",
+     "esperado": "Cardiología / Preferente",
+     "obtenido": "Otra / Revisión humana",
+     "explicacion": "«Presiones sobre 160 en todos los controles»: el texto no permite definir la prioridad con seguridad. Requiere revisión humana."
+    },
+    {
+     "id": "PAR2-12",
+     "esperado": "Traumatología / Preferente",
+     "obtenido": "Traumatología / Revisión humana",
+     "explicacion": "«Se torció la rodilla jugando fútbol»: el texto no permite definir la prioridad con seguridad. Requiere revisión humana."
+    },
+    {
+     "id": "PAR2-13",
+     "esperado": "Traumatología / Preferente",
+     "obtenido": "Traumatología / Revisión humana",
+     "explicacion": "«Codo de tenista hace cinco meses»: el texto no permite definir la prioridad con seguridad. Requiere revisión humana."
+    },
+    {
+     "id": "PAR2-14",
+     "esperado": "Dermatología / Preferente",
+     "obtenido": "Traumatología / Revisión humana",
+     "explicacion": "«Peca del hombro que cambió de forma»: el texto no permite definir la prioridad con seguridad. Requiere revisión humana."
+    },
+    {
+     "id": "PAR2-15",
+     "esperado": "Dermatología / Preferente",
+     "obtenido": "Dermatología / Revisión humana",
+     "explicacion": "«Urticaria casi diaria»: el texto no permite definir la prioridad con seguridad. Requiere revisión humana."
+    },
+    {
+     "id": "PAR2-16",
+     "esperado": "Gastroenterología / Preferente",
+     "obtenido": "Otra / Revisión humana",
+     "explicacion": "«Se atraganta con el pan y la»: el texto no permite definir la prioridad con seguridad. Requiere revisión humana."
+    },
+    {
+     "id": "PAR2-17",
+     "esperado": "Gastroenterología / Preferente",
+     "obtenido": "Gastroenterología / Revisión humana",
+     "explicacion": "«Diarrea intermitente y pérdida de cinco kilos no» y «Diarrea intermitente y pérdida de cinco kilos no»: alarmas negadas, pero sin datos de estabilidad. Una persona debe definir la prioridad."
+    },
+    {
+     "id": "PAR2-24",
+     "esperado": "Salud mental / Regular",
+     "obtenido": "Salud mental / Revisión humana",
+     "explicacion": "«suicidas»: posible señal de alarma. Requiere revisión humana."
+    }
+   ]
+  }
+ ]
+}

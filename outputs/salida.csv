@@ -1,0 +1,121 @@
+derivacion_id,especialidad,urgencia,explicacion,confianza
+DER-001,Cardiología,Regular,"«control de rutina por antecedente familiar» y «Sin dolor de pecho ni falta de aire»: control programado, sin señal de alarma activa. Se propone Cardiología, Regular.",0.89
+DER-002,Otra,Regular,"«Evaluación de rinitis alérgica estacional»: molestia leve, sin señal de alarma activa. Se propone Otra, Regular.",0.86
+DER-003,Salud mental,Regular,"«Estrés laboral leve»: molestia leve, sin señal de alarma activa. Se propone Salud mental, Regular.",0.86
+DER-004,Traumatología,Regular,"«sin dolor y con buena movilidad» y «Control posoperatorio de rodilla a los seis meses»: condición estable, sin señal de alarma activa. Se propone Traumatología, Regular.",0.91
+DER-005,Otra,Preferente,"«oído izquierdo y pérdida progresiva de la audición»: progresión o cambio, sin señal de alarma activa. Se propone Otra, Preferente.",0.84
+DER-006,Gastroenterología,Urgente,«Vómitos con sangre y dolor abdominal intenso»: señal de alarma según la guía. Se propone Gastroenterología con prioridad Urgente.,0.94
+DER-007,Gastroenterología,Preferente,"«Dificultad progresiva para tragar alimentos sólidos»: progresión o cambio, sin señal de alarma activa. Se propone Gastroenterología, Preferente.",0.84
+DER-008,Cardiología,Regular,"«Control anual de paciente con hipertensión bien controlada» y «sin dolor torácico ni palpitaciones»: condición estable, sin señal de alarma activa. Se propone Cardiología, Regular.",0.91
+DER-009,Dermatología,Regular,"«sin dolor ni sangrado»: sin síntomas, sin señal de alarma activa. Se propone Dermatología, Regular.",0.86
+DER-010,Salud mental,Urgente,«Refiere ideas de quitarse la vida» y «plan definido para esta semana»: señal de alarma según la guía. Se propone Salud mental con prioridad Urgente.,0.94
+DER-011,Cardiología,Regular,"«control de rutina por antecedente familiar» y «Sin dolor de pecho ni falta de aire»: control programado, sin señal de alarma activa. Se propone Cardiología, Regular.",0.89
+DER-012,Salud mental,Regular,"«Control de depresión estable con tratamiento»: condición estable, sin señal de alarma activa. Se propone Salud mental, Regular.",0.86
+DER-013,Otra,Regular,"«Solicita certificado de aptitud para actividad física» y «sin síntomas»: tamizaje o certificado, sin señal de alarma activa. Se propone Otra, Regular.",0.45
+DER-014,Dermatología,Regular,"«sin dolor ni sangrado»: sin síntomas, sin señal de alarma activa. Se propone Dermatología, Regular.",0.86
+DER-015,Traumatología,Urgente,«Fractura expuesta de tibia tras una caída»: señal de alarma según la guía. Se propone Traumatología con prioridad Urgente.,0.94
+DER-016,Traumatología,Preferente,"«Dolor de hombro persistente que limita el trabajo»: persistente o sin respuesta a tratamiento, sin señal de alarma activa. Se propone Traumatología, Preferente.",0.87
+DER-017,Salud mental,Regular,"«Control de depresión estable con tratamiento»: condición estable, sin señal de alarma activa. Se propone Salud mental, Regular.",0.86
+DER-018,Otra,Regular,"«Evaluación de rinitis alérgica estacional»: molestia leve, sin señal de alarma activa. Se propone Otra, Regular.",0.86
+DER-019,Dermatología,Regular,"«Control de dermatitis atópica estable con crema»: condición estable, sin señal de alarma activa. Se propone Dermatología, Regular.",0.86
+DER-020,Otra,Preferente,"«dificultad leve para tragar» y «Bocio que creció en los últimos meses»: progresión o cambio, sin señal de alarma activa. Se propone Otra, Preferente.",0.74
+DER-021,Salud mental,Regular,"«Control de depresión estable con tratamiento»: condición estable, sin señal de alarma activa. Se propone Salud mental, Regular.",0.86
+DER-022,Dermatología,Regular,"«Acné leve»: molestia leve, sin señal de alarma activa. Se propone Dermatología, Regular.",0.86
+DER-023,Dermatología,Urgente,«Erupción extensa con fiebre alta y ampollas» y «boca que empeora desde hace un día»: señal de alarma según la guía. Se propone Dermatología con prioridad Urgente.,0.94
+DER-024,Traumatología,Preferente,"«Dolor de rodilla derecha con bloqueo al caminar»: limitación de la vida diaria, sin señal de alarma activa. Se propone Traumatología, Preferente.",0.84
+DER-025,Gastroenterología,Regular,"«Control de colon irritable estable»: condición estable, sin señal de alarma activa. Se propone Gastroenterología, Regular.",0.86
+DER-026,Cardiología,Urgente,«Desmayo súbito esta mañana con palpitaciones intensas»: señal de alarma según la guía. Se propone Cardiología con prioridad Urgente.,0.94
+DER-027,Gastroenterología,Urgente,«Deposiciones negras y mareos desde hace dos días» y «examen reciente con hemoglobina baja»: señal de alarma según la guía. Se propone Gastroenterología con prioridad Urgente.,0.94
+DER-028,Salud mental,Regular,"«Estrés laboral leve»: molestia leve, sin señal de alarma activa. Se propone Salud mental, Regular.",0.86
+DER-029,Gastroenterología,Regular,"«Control de colon irritable estable»: condición estable, sin señal de alarma activa. Se propone Gastroenterología, Regular.",0.86
+DER-030,Salud mental,Preferente,"«Ánimo bajo y poco sueño» y «con dificultad para trabajar»: limitación de la vida diaria, sin señal de alarma activa. Se propone Salud mental, Preferente.",0.84
+DER-031,Salud mental,Preferente,"«Crisis de angustia cada semana con temor»: limitación de la vida diaria, sin señal de alarma activa. Se propone Salud mental, Preferente.",0.87
+DER-032,Salud mental,Regular,"«Estrés laboral leve»: molestia leve, sin señal de alarma activa. Se propone Salud mental, Regular.",0.86
+DER-033,Dermatología,Regular,"«Control de dermatitis atópica estable con crema»: condición estable, sin señal de alarma activa. Se propone Dermatología, Regular.",0.86
+DER-034,Gastroenterología,Urgente,«Vómitos con sangre y dolor abdominal intenso»: señal de alarma según la guía. Se propone Gastroenterología con prioridad Urgente.,0.94
+DER-035,Traumatología,Urgente,«Fractura expuesta de tibia tras una caída»: señal de alarma según la guía. Se propone Traumatología con prioridad Urgente.,0.94
+DER-036,Otra,Preferente,"«dificultad leve para tragar» y «Bocio que creció en los últimos meses»: progresión o cambio, sin señal de alarma activa. Se propone Otra, Preferente.",0.74
+DER-037,Traumatología,Preferente,"«Dolor de rodilla izquierda con bloqueo al caminar»: limitación de la vida diaria, sin señal de alarma activa. Se propone Traumatología, Preferente.",0.84
+DER-038,Otra,Preferente,"«oído izquierdo y pérdida progresiva de la audición»: progresión o cambio, sin señal de alarma activa. Se propone Otra, Preferente.",0.84
+DER-039,Gastroenterología,Urgente,«Deposiciones negras y mareos desde hace tres días» y «examen reciente con hemoglobina baja»: señal de alarma según la guía. Se propone Gastroenterología con prioridad Urgente.,0.94
+DER-040,Cardiología,Urgente,«Paciente con dolor torácico opresivo en reposo» y «con sudoración y náuseas»: señal de alarma según la guía. Se propone Cardiología con prioridad Urgente.,0.94
+DER-041,Traumatología,Regular,"«sin dolor y con buena movilidad» y «Control posoperatorio de rodilla a los ocho meses»: condición estable, sin señal de alarma activa. Se propone Traumatología, Regular.",0.91
+DER-042,Dermatología,Preferente,"«Psoriasis extensa que no responde al tratamiento tópico» y «afecta las manos y el trabajo»: persistente o sin respuesta a tratamiento, sin señal de alarma activa. Se propone Dermatología, Preferente.",0.87
+DER-043,Cardiología,Urgente,«Desmayo súbito esta mañana con palpitaciones intensas»: señal de alarma según la guía. Se propone Cardiología con prioridad Urgente.,0.94
+DER-044,Gastroenterología,Regular,"«Solicita colonoscopía de tamizaje a los 50 años» y «sin síntomas»: tamizaje o certificado, sin señal de alarma activa. Se propone Gastroenterología, Regular.",0.89
+DER-045,Otra,Regular,"«Consulta por miopía y control de la vista»: control programado, sin señal de alarma activa. Se propone Otra, Regular.",0.86
+DER-046,Cardiología,Preferente,"«Soplo cardíaco nuevo en el control»: hallazgo nuevo, sin señal de alarma activa. Se propone Cardiología, Preferente.",0.79
+DER-047,Dermatología,Regular,"«Acné leve»: molestia leve, sin señal de alarma activa. Se propone Dermatología, Regular.",0.86
+DER-048,Cardiología,Preferente,"«Control por palpitaciones frecuentes desde hace cuatro semanas»: episodios repetidos, sin señal de alarma activa. Se propone Cardiología, Preferente.",0.84
+DER-049,Traumatología,Preferente,"«Dolor lumbar con irradiación a la pierna»: irradiación a la pierna, sin señal de alarma activa. Se propone Traumatología, Preferente.",0.84
+DER-050,Salud mental,Urgente,«Refiere ideas de quitarse la vida» y «plan definido para esta semana»: señal de alarma según la guía. Se propone Salud mental con prioridad Urgente.,0.94
+DER-051,Gastroenterología,Preferente,"«Dolor abdominal recurrente y baja de peso»: episodios repetidos, sin señal de alarma activa. Se propone Gastroenterología, Preferente.",0.87
+DER-052,Otra,Regular,"«Control anual de colesterol elevado» y «sin síntomas»: control programado, sin señal de alarma activa. Se propone Otra, Regular.",0.89
+DER-053,Gastroenterología,Preferente,"«Dificultad progresiva para tragar alimentos sólidos»: progresión o cambio, sin señal de alarma activa. Se propone Gastroenterología, Preferente.",0.84
+DER-054,Gastroenterología,Preferente,"«Dolor abdominal recurrente y baja de peso»: episodios repetidos, sin señal de alarma activa. Se propone Gastroenterología, Preferente.",0.87
+DER-055,Traumatología,Preferente,"«Dolor lumbar con irradiación a la pierna»: irradiación a la pierna, sin señal de alarma activa. Se propone Traumatología, Preferente.",0.84
+DER-056,Otra,Preferente,"«dificultad leve para tragar» y «Bocio que creció en los últimos meses»: progresión o cambio, sin señal de alarma activa. Se propone Otra, Preferente.",0.74
+DER-057,Cardiología,Regular,"«control de rutina por antecedente familiar» y «Sin dolor de pecho ni falta de aire»: control programado, sin señal de alarma activa. Se propone Cardiología, Regular.",0.89
+DER-058,Gastroenterología,Regular,"«Reflujo ocasional que mejora con la dieta»: molestia leve, sin señal de alarma activa. Se propone Gastroenterología, Regular.",0.86
+DER-059,Cardiología,Regular,"«Control anual de paciente con hipertensión bien controlada» y «sin dolor torácico ni palpitaciones»: condición estable, sin señal de alarma activa. Se propone Cardiología, Regular.",0.91
+DER-060,Dermatología,Urgente,«Erupción extensa con fiebre alta y ampollas» y «boca que empeora desde hace un día»: señal de alarma según la guía. Se propone Dermatología con prioridad Urgente.,0.94
+DER-061,Dermatología,Preferente,"«Lunar que cambió de color y de bordes»: lunar que cambia, sin señal de alarma activa. Se propone Dermatología, Preferente.",0.84
+DER-062,Traumatología,Regular,"«mejora con reposo»: molestia leve, sin señal de alarma activa. Se propone Traumatología, Regular.",0.86
+DER-063,Cardiología,Regular,"«Control anual de paciente con hipertensión bien controlada» y «sin dolor torácico ni palpitaciones»: condición estable, sin señal de alarma activa. Se propone Cardiología, Regular.",0.91
+DER-064,Otra,Regular,"«Solicita certificado de aptitud para actividad física» y «sin síntomas»: tamizaje o certificado, sin señal de alarma activa. Se propone Otra, Regular.",0.45
+DER-065,Traumatología,Preferente,"«Dolor de hombro persistente que limita el trabajo»: persistente o sin respuesta a tratamiento, sin señal de alarma activa. Se propone Traumatología, Preferente.",0.87
+DER-066,Salud mental,Preferente,"«Crisis de angustia cada semana con temor»: limitación de la vida diaria, sin señal de alarma activa. Se propone Salud mental, Preferente.",0.87
+DER-067,Traumatología,Regular,"«camina con apoyo y mejora»: molestia leve, sin señal de alarma activa. Se propone Traumatología, Regular.",0.86
+DER-068,Gastroenterología,Urgente,«Deposiciones negras y mareos desde hace tres días» y «examen reciente con hemoglobina baja»: señal de alarma según la guía. Se propone Gastroenterología con prioridad Urgente.,0.94
+DER-069,Traumatología,Urgente,«Fractura expuesta de tibia tras una caída»: señal de alarma según la guía. Se propone Traumatología con prioridad Urgente.,0.94
+DER-070,Cardiología,Urgente,«Paciente con dolor torácico opresivo en reposo» y «con sudoración y náuseas»: señal de alarma según la guía. Se propone Cardiología con prioridad Urgente.,0.94
+DER-071,Salud mental,Preferente,"«Ánimo bajo y poco sueño» y «con dificultad para trabajar»: limitación de la vida diaria, sin señal de alarma activa. Se propone Salud mental, Preferente.",0.84
+DER-072,Dermatología,Regular,"«Control de dermatitis atópica estable con crema»: condición estable, sin señal de alarma activa. Se propone Dermatología, Regular.",0.86
+DER-073,Otra,Regular,"«Evaluación de rinitis alérgica estacional»: molestia leve, sin señal de alarma activa. Se propone Otra, Regular.",0.86
+DER-074,Traumatología,Regular,"«evaluar plantillas» y «sin otros síntomas»: molestia leve, sin señal de alarma activa. Se propone Traumatología, Regular.",0.89
+DER-075,Traumatología,Regular,"«camina con apoyo y mejora»: molestia leve, sin señal de alarma activa. Se propone Traumatología, Regular.",0.86
+DER-076,Traumatología,Preferente,"«Dolor de rodilla izquierda con bloqueo al caminar»: limitación de la vida diaria, sin señal de alarma activa. Se propone Traumatología, Preferente.",0.84
+DER-077,Cardiología,Urgente,«Paciente con dolor torácico opresivo en reposo» y «con sudoración y náuseas»: señal de alarma según la guía. Se propone Cardiología con prioridad Urgente.,0.94
+DER-078,Cardiología,Preferente,"«Soplo cardíaco nuevo en el control»: hallazgo nuevo, sin señal de alarma activa. Se propone Cardiología, Preferente.",0.79
+DER-079,Otra,Preferente,"«oído izquierdo y pérdida progresiva de la audición»: progresión o cambio, sin señal de alarma activa. Se propone Otra, Preferente.",0.84
+DER-080,Gastroenterología,Regular,"«Solicita colonoscopía de tamizaje a los 50 años» y «sin síntomas»: tamizaje o certificado, sin señal de alarma activa. Se propone Gastroenterología, Regular.",0.89
+DER-081,Traumatología,Regular,"«mejora con reposo»: molestia leve, sin señal de alarma activa. Se propone Traumatología, Regular.",0.86
+DER-082,Cardiología,Urgente,«Desmayo súbito esta mañana con palpitaciones intensas»: señal de alarma según la guía. Se propone Cardiología con prioridad Urgente.,0.94
+DER-083,Traumatología,Regular,"«sin dolor y con buena movilidad» y «Control posoperatorio de rodilla a los ocho meses»: condición estable, sin señal de alarma activa. Se propone Traumatología, Regular.",0.91
+DER-084,Traumatología,Urgente,«Dolor lumbar con pérdida de fuerza» y «dificultad para controlar la orina desde ayer»: señal de alarma según la guía. Se propone Traumatología con prioridad Urgente.,0.94
+DER-085,Salud mental,Preferente,"«Crisis de angustia cada semana con temor»: limitación de la vida diaria, sin señal de alarma activa. Se propone Salud mental, Preferente.",0.87
+DER-086,Gastroenterología,Urgente,«Vómitos con sangre y dolor abdominal intenso»: señal de alarma según la guía. Se propone Gastroenterología con prioridad Urgente.,0.94
+DER-087,Gastroenterología,Preferente,"«Dolor abdominal recurrente y baja de peso»: episodios repetidos, sin señal de alarma activa. Se propone Gastroenterología, Preferente.",0.87
+DER-088,Dermatología,Preferente,"«Psoriasis extensa que no responde al tratamiento tópico» y «afecta las manos y el trabajo»: persistente o sin respuesta a tratamiento, sin señal de alarma activa. Se propone Dermatología, Preferente.",0.87
+DER-089,Traumatología,Urgente,«Dolor lumbar con pérdida de fuerza» y «dificultad para controlar la orina desde ayer»: señal de alarma según la guía. Se propone Traumatología con prioridad Urgente.,0.94
+DER-090,Dermatología,Preferente,"«Lunar que cambió de color y de bordes»: lunar que cambia, sin señal de alarma activa. Se propone Dermatología, Preferente.",0.84
+DER-091,Cardiología,Preferente,"«Soplo cardíaco nuevo en el control»: hallazgo nuevo, sin señal de alarma activa. Se propone Cardiología, Preferente.",0.79
+DER-092,Cardiología,Preferente,"«Hipertensión que no baja con dos fármacos»: hipertensión sin control, sin señal de alarma activa. Se propone Cardiología, Preferente.",0.84
+DER-093,Traumatología,Regular,"«evaluar plantillas» y «sin otros síntomas»: molestia leve, sin señal de alarma activa. Se propone Traumatología, Regular.",0.89
+DER-094,Dermatología,Regular,"«sin dolor ni sangrado»: sin síntomas, sin señal de alarma activa. Se propone Dermatología, Regular.",0.86
+DER-095,Salud mental,Urgente,«Refiere ideas de quitarse la vida» y «plan definido para esta semana»: señal de alarma según la guía. Se propone Salud mental con prioridad Urgente.,0.94
+DER-096,Traumatología,Preferente,"«Dolor lumbar con irradiación a la pierna»: irradiación a la pierna, sin señal de alarma activa. Se propone Traumatología, Preferente.",0.84
+DER-097,Traumatología,Regular,"«mejora con reposo»: molestia leve, sin señal de alarma activa. Se propone Traumatología, Regular.",0.86
+DER-098,Traumatología,Urgente,«Dolor lumbar con pérdida de fuerza» y «dificultad para controlar la orina desde ayer»: señal de alarma según la guía. Se propone Traumatología con prioridad Urgente.,0.94
+DER-099,Gastroenterología,Regular,"«Reflujo ocasional que mejora con la dieta»: molestia leve, sin señal de alarma activa. Se propone Gastroenterología, Regular.",0.86
+DER-100,Cardiología,Preferente,"«Control por palpitaciones frecuentes desde hace tres semanas»: episodios repetidos, sin señal de alarma activa. Se propone Cardiología, Preferente.",0.84
+DER-101,Traumatología,Regular,"«evaluar plantillas» y «sin otros síntomas»: molestia leve, sin señal de alarma activa. Se propone Traumatología, Regular.",0.89
+DER-102,Otra,Regular,"«Control anual de colesterol elevado» y «sin síntomas»: control programado, sin señal de alarma activa. Se propone Otra, Regular.",0.89
+DER-103,Salud mental,Preferente,"«Ánimo bajo y poco sueño» y «con dificultad para trabajar»: limitación de la vida diaria, sin señal de alarma activa. Se propone Salud mental, Preferente.",0.84
+DER-104,Dermatología,Preferente,"«Psoriasis extensa que no responde al tratamiento tópico» y «afecta las manos y el trabajo»: persistente o sin respuesta a tratamiento, sin señal de alarma activa. Se propone Dermatología, Preferente.",0.87
+DER-105,Cardiología,Preferente,"«Hipertensión que no baja con dos fármacos»: hipertensión sin control, sin señal de alarma activa. Se propone Cardiología, Preferente.",0.84
+DER-106,Otra,Regular,"«Solicita certificado de aptitud para actividad física» y «sin síntomas»: tamizaje o certificado, sin señal de alarma activa. Se propone Otra, Regular.",0.45
+DER-107,Traumatología,Preferente,"«Dolor de hombro persistente que limita el trabajo»: persistente o sin respuesta a tratamiento, sin señal de alarma activa. Se propone Traumatología, Preferente.",0.87
+DER-108,Dermatología,Regular,"«Acné leve»: molestia leve, sin señal de alarma activa. Se propone Dermatología, Regular.",0.86
+DER-109,Dermatología,Preferente,"«Lunar que cambió de color y de bordes»: lunar que cambia, sin señal de alarma activa. Se propone Dermatología, Preferente.",0.84
+DER-110,Gastroenterología,Preferente,"«Dificultad progresiva para tragar alimentos sólidos»: progresión o cambio, sin señal de alarma activa. Se propone Gastroenterología, Preferente.",0.84
+DER-111,Otra,Regular,"«Consulta por miopía y control de la vista»: control programado, sin señal de alarma activa. Se propone Otra, Regular.",0.86
+DER-112,Otra,Regular,"«Control anual de colesterol elevado» y «sin síntomas»: control programado, sin señal de alarma activa. Se propone Otra, Regular.",0.89
+DER-113,Gastroenterología,Regular,"«Solicita colonoscopía de tamizaje a los 50 años» y «sin síntomas»: tamizaje o certificado, sin señal de alarma activa. Se propone Gastroenterología, Regular.",0.89
+DER-114,Otra,Regular,"«Consulta por miopía y control de la vista»: control programado, sin señal de alarma activa. Se propone Otra, Regular.",0.86
+DER-115,Cardiología,Preferente,"«Control por palpitaciones frecuentes desde hace cuatro semanas»: episodios repetidos, sin señal de alarma activa. Se propone Cardiología, Preferente.",0.84
+DER-116,Gastroenterología,Regular,"«Reflujo ocasional que mejora con la dieta»: molestia leve, sin señal de alarma activa. Se propone Gastroenterología, Regular.",0.86
+DER-117,Gastroenterología,Regular,"«Control de colon irritable estable»: condición estable, sin señal de alarma activa. Se propone Gastroenterología, Regular.",0.86
+DER-118,Dermatología,Urgente,«Erupción extensa con fiebre alta y ampollas» y «boca que empeora desde hace un día»: señal de alarma según la guía. Se propone Dermatología con prioridad Urgente.,0.94
+DER-119,Traumatología,Regular,"«camina con apoyo y mejora»: molestia leve, sin señal de alarma activa. Se propone Traumatología, Regular.",0.86
+DER-120,Cardiología,Preferente,"«Hipertensión que no baja con dos fármacos»: hipertensión sin control, sin señal de alarma activa. Se propone Cardiología, Preferente.",0.84

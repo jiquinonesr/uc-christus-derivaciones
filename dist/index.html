@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; frame-src 'none'; object-src 'none'">
+<meta name="robots" content="noindex">
+<meta name="description" content="Prototipo de apoyo a la gestión de derivaciones. Datos 100 % ficticios.">
+<title>UC CHRISTUS | Derivaciones Inteligentes (prototipo)</title>
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <button class="btn-menu" id="btn-menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"></button>
+  <a class="marca" href="#/inicio" aria-label="Ir al inicio">
+    <img class="logo" data-logo src="assets/logo_uc_christus.svg" width="189" height="21" alt="UC CHRISTUS">
+    <span class="marca-texto">Derivaciones Inteligentes</span>
+  </a>
+  <span class="sello">Prototipo</span>
+  <button class="estado" id="estado" type="button" title="Ver estado y simulación de falla"><span class="punto"></span><span id="estado-texto">Iniciando…</span></button>
+</header>
+
+<div class="cuerpo">
+  <nav class="menu" id="menu" aria-label="Secciones"></nav>
+  <div class="velo" id="velo"></div>
+  <div class="columna">
+    <main id="contenido" tabindex="-1"><p class="cargando">Procesando las derivaciones en este navegador…</p></main>
+    <footer class="pie">
+      <img class="logo" data-logo src="assets/logo_uc_christus.svg" width="126" height="14" alt="UC CHRISTUS">
+      <p>Prototipo desarrollado para el desafío técnico UC CHRISTUS. Datos 100 % ficticios. Sistema de apoyo a la gestión de derivaciones. No reemplaza la evaluación profesional.</p>
+    </footer>
+  </div>
+</div>
+
+<dialog id="detalle" aria-labelledby="detalle-titulo"></dialog>
+<div id="aviso" class="aviso" role="status" aria-live="polite"></div>
+<div id="globo" class="globo" role="tooltip" hidden></div>
+<section id="reporte" aria-hidden="true"></section>
+<noscript><p style="padding:24px">La plataforma clasifica dentro del navegador y necesita JavaScript activado.</p></noscript>
+
+<script src="js/anonymizer.js"></script>
+<script src="js/preprocessing.js"></script>
+<script src="js/negation.js"></script>
+<script src="js/lexicon.js"></script>
+<script src="js/classifier.js"></script>
+<script src="js/baseline.js"></script>
+<script src="js/safety.js"></script>
+<script src="js/fallback.js"></script>
+<script src="js/evaluation.js"></script>
+<script src="js/export.js"></script>
+<script src="data/datos.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/nucleo.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/bandeja.js"></script>
+<script src="js/review.js"></script>
+<script src="js/paneles.js"></script>
+<script src="js/documentacion.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

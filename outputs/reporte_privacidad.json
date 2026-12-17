@@ -1,0 +1,18 @@
+{
+ "generado": "2026-12-17T15:44:05.356Z",
+ "derivaciones": 120,
+ "derivaciones_con_identificadores": 10,
+ "identificadores_ocultados": {
+  "rut": 2,
+  "telefono": 5,
+  "correo": 3,
+  "nombre": 2,
+  "otro": 0
+ },
+ "identificadores_originales_buscados": 12,
+ "archivos_publicos_revisados": 91,
+ "apariciones_en_archivos_publicos": 0,
+ "detalle": [],
+ "resultado": "APROBADO",
+ "nota": "Este reporte contiene solo conteos. Los valores originales no se guardan."
+}
